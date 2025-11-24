@@ -217,7 +217,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 👤 Author
 
 Your Name
-- GitHub: [[@yourusername](https://github.com/for-real-afk)]
+- GitHub: [[@for-real-afk](https://github.com/for-real-afk)]
 
 ## 🙏 Acknowledgments
 
